@@ -1,0 +1,82 @@
+body {
+    font-family: Arial;
+    background: #0b1220;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.container {
+    width: 600px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+p {
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.stats div {
+    background: #111b2e;
+    padding: 10px;
+    border-radius: 6px;
+    width: 30%;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.ticket {
+    background: #111b2e;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.OPEN { background: orange; }
+.RESOLVED { background: green; }
+
+.severity {
+    font-size: 12px;
+    margin-left: 10px;
+    opacity: 0.8;
+}
