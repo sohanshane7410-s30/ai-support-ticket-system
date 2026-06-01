@@ -54,3 +54,4 @@ async function loadTickets() {
 
     document.getElementById("ticketList").innerHTML = html;
 }
+loadTickets();
